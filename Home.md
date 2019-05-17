@@ -8,11 +8,17 @@ Currently addin template supports 3 different configurations:
 
 ![Just one target](https://github.com/Equipple/vs-templates-revit-addin/raw/master/.github/assets/one_target.png)
 
+so by replacing `net47` with `net451` you will target Revit 2016 instead of 2019.
+
+
 # Support only few Revit versions (instead of 2014-2020)
 
 You can restrict the range of Revit version your addin targets by modifying .csproj file:
 
 ![Many targets](https://github.com/Equipple/vs-templates-revit-addin/raw/master/.github/assets/targets.png)
+
+So by removing `net40` from the list you will exclude Revit 2014 from supported Revit versions.
+
 
 # Taming the Ribbon (tabs, panels, buttons)
 
