@@ -6,12 +6,13 @@ Currently addin template supports 3 different configurations:
 * Debug - builds addin for all Revit versions in Debug mode (code is unoptimized and you can debug it)
 * Debug One - this special config targets only one specific Revit version, it's useful when you are actively debugging your addin and you don't need to target a wide range of Revit versions. You can change the target version by editing .csproj file:
 
-
+![Just one target](https://github.com/Equipple/vs-templates-revit-addin/raw/master/.github/assets/one_target.png)
 
 # Support only few Revit versions (instead of 2014-2020)
 
 You can restrict the range of Revit version your addin targets by modifying .csproj file:
 
+![Many targets](https://github.com/Equipple/vs-templates-revit-addin/raw/master/.github/assets/targets.png)
 
 # Taming the Ribbon (tabs, panels, buttons)
 
