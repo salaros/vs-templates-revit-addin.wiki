@@ -1,3 +1,25 @@
+# First things first
+
+The first thing you have to do is to change the information about addin author, author ID etc
+
+![Visual Studio](https://raw.githubusercontent.com/Equipple/vs-templates-revit-addin/0.1.1/assets/properties-add-in-data.png)
+
+
+# Revit versions ≈ .NET versions
+
+By default addins created with my template will match Revit versions and .NET Framework versions as follows:
+
+| Revit | .NET Framework |
+|-------|----------------|
+| 2014  | 4.0 (net40)    |
+| 2015  | 4.5 (net45)    |
+| 2016  | 4.5.1 (net451) |
+| 2017  | 4.5.2 (net452) |
+| 2018  | 4.6 (net46)    |
+| 2019  | 4.7 (net47)    |
+| 2020  | 4.7.1 (net471) |
+
+
 # Target just one Revit version (e.g. while debugging)
 
 Sometimes you don't need / want to build multiple Revit versions.
